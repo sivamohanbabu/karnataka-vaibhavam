@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Karnataka Vaibhavam | ಕರ್ನಾಟಕ ವೈಭವ — Heritage Palaces, History, Regions, Food, Rangoli & Kannada Portal</title>
+  <meta name="description" content="Explore iconic palaces and heritage sites across Old Mysuru, Uttara Karnataka, Karavali & Malnad, Kannada history & 8 Jnanpith Awards, regional cuisine, Dasara & Yakshagana, traditional Rangoli studio, and full Kannada learning." />
+
+  <!-- Google Fonts: Cinzel + Plus Jakarta Sans + Noto Sans Kannada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=20261222" />
+  <link rel="stylesheet" href="css/extensions.css?v=20261222e" />
+  <link rel="stylesheet" href="css/chatbot.css?v=20261225" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark" aria-hidden="true">ಕ</div>
+        <div class="brand-text">
+          <strong>Karnataka Vaibhavam</strong>
+          <span>ಕರ್ನಾಟಕ ವೈಭವ • ಪರಂಪರೆ &amp; ಕಲಿಕೆ</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#palaces">Palaces</a></li>
+          <li><a href="#regions">Regions</a></li>
+          <li><a href="#history">History</a></li>
+          <li><a href="#food">Food</a></li>
+          <li><a href="#events">Events &amp; Arts</a></li>
+          <li><a href="#muggus">Rangoli</a></li>
+          <li><a href="#corporate-lms">15-Day LMS</a></li>
+          <li><a href="#write-practice">Write Kannada</a></li>
+          <li><a href="#share">Scan QR</a></li>
+          <li><a href="#learn" class="nav-cta">Learn Kannada</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Landing Section -->
+  <section class="hero" id="top">
+    <img src="assets/images/hero-mysore-palace.jpg" alt="Illuminated Mysore Palace in Karnataka at golden twilight with royal crimson and turmeric-gold glow" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">Complete Karnataka Heritage &amp; Kannada Portal</div>
+      <p class="hero-telugu-welcome">ಸ್ವಾಗತ! ನಮ್ಮ ಕರ್ನಾಟಕದ ಅರಮನೆಗಳು, ಇತಿಹಾಸ, ಸಂಸ್ಕೃತಿ, ಆಹಾರ &amp; ಕನ್ನಡ ಭಾಷೆ</p>
+      <h1>Royal Palaces, Regions, History, Food &amp; Kannada</h1>
+      <p class="hero-desc">
+        Begin with the grand royal palaces, UNESCO temples, and forts of <strong>Karnataka</strong>—then journey across all <strong>4 regions</strong>, 1,600+ years of dynasties, <strong>Dasara &amp; Yakshagana</strong>, regional cuisine, traditional <strong>Rangoli</strong>, and interactive <strong>Kannada language</strong> lessons.
+      </p>
+      <div class="hero-actions">
+        <a href="#palaces" class="btn btn-gold">Explore Palaces &amp; Places</a>
+        <a href="#food" class="btn btn-outline-light">Regional Food</a>
+        <a href="#history" class="btn btn-outline-light">History &amp; Regions</a>
+        <a href="#muggus" class="btn btn-outline-light">All Rangoli</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong id="stat-palaces">15</strong>
+          <span>Palaces &amp; Heritage Sites</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4</strong>
+          <span>Karnataka Regions &amp; Dialects</span>
+        </div>
+        <div class="hero-stat">
+          <strong>9</strong>
+          <span>Regional Dishes</span>
+        </div>
+        <div class="hero-stat">
+          <strong id="stat-score">0</strong>
+          <span>Your Quiz Points</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="muggu-divider" aria-hidden="true"></div>
+
+  <!-- Greeting Ribbon -->
+  <div class="welcome-ribbon">
+    <div class="container ribbon-inner">
+      <div class="ribbon-word">
+        <span class="ribbon-tag">Classical Quote</span>
+        <span class="ribbon-telugu">“ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ, ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ”</span>
+        <span style="color: var(--muted); font-size: 0.9rem;">May the glorious Kannada language triumph and live forever — B. M. Srikantaiah</span>
+      </div>
+      <button class="audio-pill" data-speak="ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ! ಕರ್ನಾಟಕ ವೈಭವ ಪೋರ್ಟಲ್‌ಗೆ ಸ್ವಾಗತ.">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg> Listen in Kannada
+      </button>
+    </div>
+  </div>
+
+  <!-- Concise History of Kannada at the Start -->
+  <section class="intro-history" id="telugu-story">
+    <div class="container">
+      <div class="intro-history-card">
+        <div class="intro-history-top">
+          <div>
+            <div class="eyebrow" style="margin-bottom:0.2rem;">ಕನ್ನಡ ಇತಿಹಾಸ — ಒಂದು ನೋಟ &middot; Kannada in a Nutshell</div>
+            <h2>The Story of Kannada in Few Words</h2>
+          </div>
+          <div style="display:flex; gap:0.55rem; flex-wrap:wrap; align-items:center;">
+            <button type="button" class="audio-pill" data-speak="ಕನ್ನಡವು ಎರಡು ಸಾವಿರ ವರ್ಷಗಳಿಗಿಂತಲೂ ಹಳೆಯದಾದ ಶಾಸ್ತ್ರೀಯ ಭಾಷೆ. ಕದಂಬ, ಚಾಲುಕ್ಯ, ಹೊಯ್ಸಳ ಮತ್ತು ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯಗಳ ವೈಭವದೊಂದಿಗೆ ಬೆಳೆದು ಎಂಟು ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿಗಳನ್ನು ಪಡೆದ ಹೆಮ್ಮೆಯ ಭಾಷೆಯಾಗಿದೆ.">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg> Hear in Kannada
+            </button>
+            <a href="#history" class="btn btn-subtle" style="padding:0.4rem 0.9rem; font-size:0.8rem;">Full Timeline</a>
+          </div>
+        </div>
+        <p class="intro-history-lead">
+          Kannada is a <strong>2,400+ year-old classical Dravidian language</strong> born along the Krishna and Godavari rivers. Celebrated for its sweet, vowel-ending musical sound (<em>&ldquo;Italian of the East&rdquo;</em>), it flourished under great empires, shaped Carnatic music and stone architecture, and is now spoken by <strong>96+ million people worldwide</strong> across Uttara Karnataka, Old Mysuru, and the global diaspora.
+        </p>
+        <div class="intro-milestones">
+          <div class="intro-milestone">
+            <strong>230 BCE &ndash; 220 CE</strong>
+            <span>Satavahanas</span>
+            <p>Early Kannada roots, Amaravati Stupa &amp; Deccan trade power.</p>
+          </div>
+          <div class="intro-milestone">
+            <strong>575 CE</strong>
+            <span>First Inscription</span>
+            <p>Kalamalla stone record marks the earliest full Kannada text.</p>
+          </div>
+          <div class="intro-milestone">
+            <strong>1083 &ndash; 1323 CE</strong>
+            <span>Hoysalas</span>
+            <p>Warangal Fort, Ramappa Temple &amp; early literary patronage.</p>
+          </div>
+          <div class="intro-milestone">
+            <strong>1336 &ndash; 1646 CE</strong>
+            <span>Vijayanagara</span>
+            <p>Golden poetic era &mdash; <em>&ldquo;Desa Bhashalandu Kannada Lessa.&rdquo;</em></p>
+          </div>
+          <div class="intro-milestone">
+            <strong>1518 CE &ndash; Today</strong>
+            <span>Deccan &amp; Global</span>
+            <p>Charminar, royal palaces, Classical Language (2008) &amp; global reach.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 1. Palaces & Places (AP & Old Mysuru) ==================== -->
+  <section class="section" id="palaces">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕದ ರಾಜ ಅರಮನೆಗಳು ಮತ್ತು ಐತಿಹಾಸಿಕ ತಾಣಗಳು</div>
+        <h2>Palaces &amp; Iconic Heritage Places</h2>
+        <p>Start your Kannada heritage exploration across royal palaces, historic forts, rock-cut caves, UNESCO temples, riverfront stupas, and scenic Eastern Ghats valleys.</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="pill-group" role="tablist" aria-label="Filter by state">
+          <button class="filter-pill active" data-state="All">All Places (AP &amp; TS)</button>
+          <button class="filter-pill teal-active" data-state="Old Mysuru">Old Mysuru (ಹಳೆ ಮೈಸೂರು)</button>
+          <button class="filter-pill teal-active" data-state="Uttara Karnataka">Uttara Karnataka</button>
+          <button class="filter-pill teal-active" data-state="Kalyana Karnataka">Kalyana Karnataka</button>
+          <button class="filter-pill teal-active" data-state="Karavali">Karavali</button>
+          <button class="filter-pill teal-active" data-state="Malnad & Kodagu">Malnad &amp; Kodagu</button>
+        </div>
+        <input type="search" id="palace-search" class="search-input" placeholder="Search palaces, forts, cities..." aria-label="Search palaces and heritage places" />
+      </div>
+
+      <div class="sub-filter-row" id="category-filters">
+        <button class="filter-pill active" data-cat="All">All Categories</button>
+        <button class="filter-pill" data-cat="Palace">Royal Palaces</button>
+        <button class="filter-pill" data-cat="Fort">Historic Forts</button>
+        <button class="filter-pill" data-cat="Temple">Sacred Temples</button>
+        <button class="filter-pill" data-cat="Heritage">Heritage &amp; Caves</button>
+        <button class="filter-pill" data-cat="Nature">Nature &amp; Valleys</button>
+      </div>
+
+      <div class="palaces-grid" id="palaces-grid"></div>
+    </div>
+  </section>
+
+  <div class="muggu-divider" aria-hidden="true"></div>
+
+  <!-- ==================== 2. All Four Regions of Kannada Land ==================== -->
+  <section class="section section-alt" id="regions">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕದ ನಾಲ್ಕು ಪ್ರದೇಶಗಳು &amp; ಉಪಭಾಷೆಗಳು</div>
+        <h2>Regions of Kannada Heritage</h2>
+        <p>Explore the distinct landscapes, spoken Kannada dialects, royal landmarks, festivals, and culinary identities of Old Mysuru, Karavali, Malnad & Kodagu, and Uttara Karnataka.</p>
+      </div>
+      <div class="regions-grid" id="regions-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. History & Dynasties Timeline ==================== -->
+  <section class="section" id="history">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕ ಇತಿಹಾಸ &amp; ರಾಜವಂಶಗಳು</div>
+        <h2>History, Empires &amp; Classical Legacy</h2>
+        <p>Trace 2,200+ years of Kannada brilliance—from the Satavahana stupas and Vishnukundina caves to Hoysala stone arches, Vijayanagara poetry, Deccan palaces, and Classical Language status.</p>
+      </div>
+      <div class="timeline-grid" id="history-grid"></div>
+    </div>
+  </section>
+
+  <div class="muggu-divider" aria-hidden="true"></div>
+
+  <!-- ==================== 4. Regional Kannada Food & Cuisine ==================== -->
+  <section class="section section-alt" id="food">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕದ ಪ್ರಾದೇಶಿಕ ಆಹಾರ &amp; ಊಟ</div>
+        <h2>Food &amp; Culinary Heritage Across All Regions</h2>
+        <p>Taste the iconic dishes of Old Mysuru, Karavali, Malnad & Kodagu, and Uttara Karnataka—from royal Hyderabadi Dum Biryani and tangy Gongura Pachadi to Ragi Sangati, Pootharekulu, and sacred Ugadi Pachadi.</p>
+      </div>
+
+      <div class="sub-filter-row" id="food-region-filters">
+        <button class="filter-pill active" data-food-region="All">All Regions</button>
+        <button class="filter-pill" data-food-region="Old Mysuru">Old Mysuru</button>
+        <button class="filter-pill" data-food-region="Karavali">Karavali</button>
+        <button class="filter-pill" data-food-region="Malnad & Kodagu">Malnad & Kodagu</button>
+        <button class="filter-pill" data-food-region="All Regions">Pan-Kannada Festive</button>
+      </div>
+
+      <div class="food-grid" id="food-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. Festivals, Events & Classical Arts ==================== -->
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕದ ಹಬ್ಬಗಳು, ಜಾತ್ರೆಗಳು &amp; ಕಲೆಗಳು</div>
+        <h2>Festivals, Events &amp; Cultural Arts</h2>
+        <p>Experience vibrant gatherings from Makara Sankranti, Bathukamma, Bonalu, Ugadi, and Tirumala Brahmotsavam to Kuchipudi dance, Kalamkari, Pochampally Ikat, Kondapalli toys, and Saraswati Veena.</p>
+      </div>
+
+      <div class="akshara-subheader" style="margin-top:0;">
+        <h3>Major Karnataka Festivals &amp; Events (ಹಬ್ಬಗಳು)</h3>
+      </div>
+      <div class="events-grid" id="events-grid" style="margin-bottom:2.8rem;"></div>
+
+      <div class="akshara-subheader">
+        <h3>Classical Arts, Handlooms &amp; Crafts (ಕಲೆಗಳು &amp; ಹಸ್ತಕಲೆ)</h3>
+      </div>
+      <div class="culture-grid" id="culture-grid"></div>
+    </div>
+  </section>
+
+  <div class="muggu-divider" aria-hidden="true"></div>
+
+  <!-- ==================== 6. All Rangoli Gallery & Interactive Studio ==================== -->
+  <section class="section section-dark" id="muggus">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕರ್ನಾಟಕದ ಸಾಂಪ್ರದಾಯಿಕ ರಂಗೋಲಿ ಕಲೆ</div>
+        <h2>All Traditional Rangoli &amp; Studio</h2>
+        <p>From Sankranti Ratham chariots and Melikala dot-loops to blooming Padmam lotuses, Gobbemma circles, and unbroken temple Sikku knots—explore every traditional muggu and draw your own below.</p>
+      </div>
+
+      <div class="muggu-gallery-grid" id="muggu-gallery-grid"></div>
+
+      <div class="muggu-studio" id="muggu-studio">
+        <div class="studio-grid">
+          <div class="studio-board">
+            <svg id="muggu-svg-preview" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive Muggu Pattern Preview"></svg>
+            <canvas id="muggu-draw-canvas" width="400" height="400"></canvas>
+          </div>
+          <div>
+            <div class="eyebrow" style="color: var(--terracotta);">Interactive Chukki Rangoli Studio • ಚುಕ್ಕಿ ರಂಗೋಲಿ</div>
+            <h3 style="font-family: var(--font-display); font-size: 1.7rem; margin: 0 0 0.45rem; color: var(--maroon-dark);">
+              Draw &amp; Animate Traditional Rangoli
+            </h3>
+            <p style="font-size: 0.92rem; color: var(--muted); margin: 0 0 0.9rem;">
+              Pick a classic pattern to reveal its dot-grid lines step by step, or draw your own freehand rice-flour muggu directly on the terracotta board!
+            </p>
+            <div class="muggu-guide-box" id="muggu-guide-box">Choose a Muggu template below to begin tracing!</div>
+            <div class="studio-pattern-btns" id="studio-pattern-btns"></div>
+            <div style="font-size: 0.82rem; font-weight: 700; color: var(--maroon-dark);">Choose Rangoli Color (ಬಣ್ಣಗಳು):</div>
+            <div class="swatch-row" id="swatch-row">
+              <button class="swatch-btn active" data-color="#fbf7ee" title="Akki Hittu (Rice Flour White)" style="background:#fbf7ee;"></button>
+              <button class="swatch-btn" data-color="#f2c12e" title="Arishina (Turmeric Yellow)" style="background:#f2c12e;"></button>
+              <button class="swatch-btn" data-color="#d63b2f" title="Kumkuma (Vermilion Red)" style="background:#d63b2f;"></button>
+              <button class="swatch-btn" data-color="#1ca3a3" title="Nemali (Peacock Teal)" style="background:#1ca3a3;"></button>
+              <button class="swatch-btn" data-color="#f27a21" title="Banthi (Marigold Orange)" style="background:#f27a21;"></button>
+              <button class="swatch-btn" data-color="#e37ba9" title="Gulabi (Lotus Pink)" style="background:#e37ba9;"></button>
+            </div>
+            <div class="studio-actions">
+              <button class="btn btn-maroon" id="btn-animate-muggu">▶ Animate Pattern</button>
+              <button class="btn btn-teal" id="btn-toggle-dots">● Toggle Dots</button>
+              <button class="btn btn-subtle" id="btn-clear-muggu">↺ Clear Canvas</button>
+              <button class="btn btn-gold" id="btn-download-muggu">Download PNG</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. Complete Kannada Language Learning Portal ==================== -->
+  <section class="section" id="learn">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಕನ್ನಡ ಭಾಷಾ ಕಲಿಕಾ ಕೇಂದ್ರ &amp; ಉಪಭಾಷೆಗಳು</div>
+        <h2>Interactive Kannada Learning Portal</h2>
+        <p>Master the musical Kannada script, hear native pronunciation, compare spoken dialects across all 4 regions, explore classic literary gems, test yourself with flashcards &amp; quizzes, and trace letters by hand.</p>
+      </div>
+
+      <div class="learning-tabs" role="tablist">
+        <button class="learn-tab active" data-tab="about">About Kannada</button>
+        <button class="learn-tab" data-tab="aksharamala">Aksharamala</button>
+        <button class="learn-tab" data-tab="gunintalu">Gunintalu</button>
+        <button class="learn-tab" data-tab="grammar">Grammar &amp; Dialogues</button>
+        <button class="learn-tab" data-tab="vocabulary">Daily Words</button>
+        <button class="learn-tab" data-tab="dialects">Regional Dialects</button>
+        <button class="learn-tab" data-tab="numbers">Numbers</button>
+        <button class="learn-tab" data-tab="practice">Quiz &amp; Flashcards</button>
+        <button class="learn-tab" data-tab="tracing">Tracing Pad</button>
+      </div>
+
+      <!-- Tab 0: About Kannada (Global Learners' Guide) -->
+      <div class="learn-panel active" id="panel-about">
+        <div class="guide-stats" id="guide-stats"></div>
+        <div class="guide-grid" id="guide-overview-grid"></div>
+
+        <div class="sov-box" id="guide-sov-box"></div>
+
+        <div class="akshara-subheader">
+          <h3>Pronunciation Tips for Global Learners</h3>
+          <span style="font-size:0.85rem; color:var(--muted);">Click speaker icons to hear clear contrasts</span>
+        </div>
+        <div class="guide-grid" id="guide-pron-grid"></div>
+
+        <div class="akshara-subheader">
+          <h3>Cultural Etiquette &amp; Politeness</h3>
+          <span style="font-size:0.85rem; color:var(--muted);">How to greet and speak warmly in every Kannada setting</span>
+        </div>
+        <div class="etiquette-list" id="guide-etiquette-grid"></div>
+      </div>
+
+      <!-- Tab 1: Aksharamala -->
+      <div class="learn-panel" id="panel-aksharamala">
+        <div class="akshara-subheader">
+          <h3>Swaragalu — Vowels (ಸ್ವರಗಳು)</h3>
+          <span style="font-size: 0.85rem; color: var(--muted);">Click any letter card to hear its pronunciation</span>
+        </div>
+        <div class="akshara-grid" id="vowels-grid"></div>
+        <div class="akshara-subheader">
+          <h3>Vyanjanagalu — Consonants (ವ್ಯಂಜನಗಳು)</h3>
+          <span style="font-size: 0.85rem; color: var(--muted);">Each paired with a cultural Kannada example word</span>
+        </div>
+        <div class="akshara-grid" id="consonants-grid"></div>
+      </div>
+
+      <!-- Tab: Gunintalu (Interactive Syllable Builder) -->
+      <div class="learn-panel" id="panel-gunintalu">
+        <div class="akshara-subheader" style="margin-top:0;">
+          <h3>Interactive Kagunita Builder (ಕಾಗುಣಿತ)</h3>
+          <span style="font-size:0.85rem; color:var(--muted);">Select any base consonant to explore its 15 vowel-sign combinations</span>
+        </div>
+        <div class="gunintalu-selector" id="gunintalu-selector"></div>
+        <div class="gunintalu-grid" id="gunintalu-grid"></div>
+      </div>
+
+      <!-- Tab: Grammar, Everyday Sets & Real-World Dialogues -->
+      <div class="learn-panel" id="panel-grammar">
+        <div class="akshara-subheader" style="margin-top:0;">
+          <h3>Personal Pronouns (ಸರ್ವನಾಮಗಳು)</h3>
+          <span style="font-size:0.85rem; color:var(--muted);">Notice informal vs respectful 'you' and inclusive vs exclusive 'we'</span>
+        </div>
+        <div class="guide-grid" id="grammar-pronouns"></div>
+
+        <div class="akshara-subheader">
+          <h3>Question Words (ಪ್ರಶ್ನಾರ್ಥಕ ಪದಗಳು)</h3>
+        </div>
+        <div class="akshara-grid" id="grammar-questions"></div>
+
+        <div class="akshara-subheader">
+          <h3>Simple Tenses (ಕಾಲಗಳು — Past, Present &amp; Future)</h3>
+        </div>
+        <div class="dialect-table-wrap">
+          <table class="dialect-table">
+            <thead>
+              <tr>
+                <th>Verb</th>
+                <th>Past (ಭೂತಕಾಲ)</th>
+                <th>Present (ವರ್ತಮಾನಕಾಲ)</th>
+                <th>Future (ಭವಿಷ್ಯತ್ಕಾಲ)</th>
+                <th>Listen</th>
+              </tr>
+            </thead>
+            <tbody id="grammar-tenses-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="akshara-subheader">
+          <h3>Postpositions (ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯಗಳು)</h3>
+        </div>
+        <div class="guide-grid" id="grammar-postpositions"></div>
+
+        <div class="akshara-subheader">
+          <h3>Everyday Word Sets (Family, Colors, Days, Time &amp; Verbs)</h3>
+        </div>
+        <div class="everyday-grid" id="grammar-everyday"></div>
+
+        <div class="akshara-subheader">
+          <h3>Real-World Kannada Conversations (ಸಂಭಾಷಣೆಗಳು)</h3>
+          <span style="font-size:0.85rem; color:var(--muted);">Hear natural spoken phrases for travel, dining, and friendship</span>
+        </div>
+        <div class="convo-grid" id="grammar-conversations"></div>
+      </div>
+
+      <!-- Tab 2: Vocabulary -->
+      <div class="learn-panel" id="panel-vocabulary">
+        <div class="controls-bar">
+          <div class="pill-group" id="vocab-cat-pills"></div>
+          <input type="search" id="vocab-search" class="search-input" placeholder="Search Kannada or English..." />
+        </div>
+        <div class="vocab-grid" id="vocab-grid"></div>
+      </div>
+
+      <!-- Tab 3: Regional Dialects & Literary Gems -->
+      <div class="learn-panel" id="panel-dialects">
+        <div class="akshara-subheader" style="margin-top:0;">
+          <h3>Spoken Kannada Dialects Across 4 Regions (ಉಪಭಾಷೆಗಳು)</h3>
+        </div>
+        <div class="dialect-table-wrap">
+          <table class="dialect-table">
+            <thead>
+              <tr>
+                <th>English Meaning</th>
+                <th>Old Mysuru (ಹಳೆ ಮೈಸೂರು)</th>
+                <th>Karavali (ಕರಾವಳಿ)</th>
+                <th>Malnad &amp; Kodagu (ಮಲೆನಾಡು)</th>
+                <th>Uttara Karnataka (ಉತ್ತರ ಕರ್ನಾಟಕ)</th>
+              </tr>
+            </thead>
+            <tbody id="dialects-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="akshara-subheader">
+          <h3>Timeless Literary Gems (ಸಾಹಿತ್ಯ ರತ್ನಗಳು)</h3>
+        </div>
+        <div class="gems-grid" id="gems-grid"></div>
+      </div>
+
+      <!-- Tab 4: Numbers -->
+      <div class="learn-panel" id="panel-numbers">
+        <div class="numbers-grid" id="numbers-grid"></div>
+      </div>
+
+      <!-- Tab 5: Flashcards & Quiz -->
+      <div class="learn-panel" id="panel-practice">
+        <div class="practice-split">
+          <div class="card-box">
+            <h3>Heritage Flashcards</h3>
+            <div class="flashcard-scene" id="flashcard-scene" title="Click to flip card">
+              <div class="flashcard-inner">
+                <div class="flashcard-face flashcard-front">
+                  <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; margin-bottom: 0.5rem;">Tap to reveal meaning</div>
+                  <div class="fc-telugu" id="fc-telugu">ನಮಸ್ಕಾರ</div>
+                  <div style="font-size: 0.95rem; opacity: 0.92;" id="fc-roman">Namaskāram</div>
+                </div>
+                <div class="flashcard-face flashcard-back">
+                  <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; margin-bottom: 0.5rem;">Meaning &amp; Example</div>
+                  <div style="font-size: 1.35rem; font-weight: 700; margin-bottom: 0.5rem;" id="fc-english">Hello / Respectful greeting</div>
+                  <div class="telugu" style="font-size: 0.95rem; color: var(--gold-soft);" id="fc-example"></div>
+                </div>
+              </div>
+            </div>
+            <div class="fc-controls">
+              <button class="btn btn-subtle" id="fc-prev">← Prev</button>
+              <button class="audio-pill" id="fc-speak"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg> Speak</button>
+              <button class="btn btn-maroon" id="fc-next">Next →</button>
+            </div>
+          </div>
+          <div class="card-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem; margin-bottom:0.6rem;">
+              <h3 style="margin:0;">Kannada &amp; Heritage Quiz</h3>
+              <span class="tag-chip" id="quiz-score-badge">Score: 0 / 0</span>
+            </div>
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-progress-fill"></div></div>
+            <div class="quiz-prompt" id="quiz-prompt"></div>
+            <div class="quiz-options" id="quiz-options"></div>
+            <div class="quiz-note" id="quiz-note"></div>
+            <div class="quiz-footer">
+              <span style="font-size:0.84rem; color:var(--muted);" id="quiz-counter">Question 1 of 10</span>
+              <div style="display:flex; gap:0.5rem;">
+                <button class="btn btn-subtle" id="quiz-restart">↺ Restart</button>
+                <button class="btn btn-maroon" id="quiz-next" disabled>Next Question →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 6: Script Tracing Pad -->
+      <div class="learn-panel" id="panel-tracing">
+        <div class="tracing-wrap">
+          <div class="card-box">
+            <h3>Select a Kannada Letter</h3>
+            <p style="font-size:0.86rem; color:var(--muted); margin-top:0;">Choose a character to display as a faint calligraphy guide, then trace it on the pad using your mouse or finger.</p>
+            <div class="trace-letter-list" id="trace-letter-list"></div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+              <button class="audio-pill" id="trace-speak-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg> Hear Letter</button>
+              <button class="btn btn-subtle" id="trace-clear-btn">↺ Clear Pad</button>
+            </div>
+          </div>
+          <div>
+            <div class="canvas-frame">
+              <canvas id="tracing-canvas" width="760" height="360"></canvas>
+            </div>
+            <p style="font-size:0.84rem; color:var(--muted); margin-top:0.55rem;" id="trace-label-display">Currently practicing: ಅ — a (ಅಮ್ಮ - Mother)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7B. Mobile Finger Writing Studio (All 49 Kannada Letters) ==================== -->
+  <section class="section" id="write-practice">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಬೆರಳಿನಿಂದ ಕನ್ನಡ ಅಕ್ಷರಗಳ ಅಭ್ಯಾಸ &middot; Mobile Touch Practice</div>
+        <h2>Write All 49 Kannada Letters With Your Finger</h2>
+        <p>Designed for phones, tablets, and desktop. Choose any vowel (Achulu) or consonant (Hallulu), trace the guided curves smoothly with your finger or stylus, hear native Kannada pronunciation, and track every letter you master.</p>
+      </div>
+
+      <div class="writer-shell">
+        <div class="writer-top-bar">
+          <div class="pill-group" role="tablist" aria-label="Filter writing letters">
+            <button type="button" class="filter-pill active" data-writer-group="all">All 49 Letters</button>
+            <button type="button" class="filter-pill" data-writer-group="vowels">Vowels (ಸ್ವರಗಳು &middot; 15)</button>
+            <button type="button" class="filter-pill" data-writer-group="consonants">Consonants (ವ್ಯಂಜನಗಳು &middot; 34)</button>
+          </div>
+          <div class="writer-progress-pill" id="writer-progress-pill">Practiced: 0 / 49</div>
+        </div>
+
+        <div class="writer-progress-bar"><div class="writer-progress-fill" id="writer-progress-fill"></div></div>
+
+        <div class="writer-layout">
+          <!-- Left / Top on mobile: Active Canvas -->
+          <div class="writer-stage">
+            <div class="writer-current-header">
+              <div>
+                <span class="writer-active-char telugu" id="writer-active-char">ಅ</span>
+                <span class="writer-active-meta">
+                  <strong id="writer-active-roman">a</strong>
+                  <span id="writer-active-word" class="telugu">ಅಮ್ಮ — Mother</span>
+                </span>
+              </div>
+              <button type="button" class="audio-pill" id="writer-speak-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 010 7.07"/></svg>
+                Hear Letter
+              </button>
+            </div>
+
+            <div class="writer-canvas-wrap">
+              <canvas id="mobile-writer-canvas" aria-label="Touch canvas for practicing Kannada letters"></canvas>
+            </div>
+
+            <div class="writer-toolbar">
+              <div class="writer-colors" id="writer-colors" aria-label="Ink color">
+                <button type="button" class="w-color active" data-wcolor="#6a1b1a" title="Temple Maroon" style="background:#6a1b1a;"></button>
+                <button type="button" class="w-color" data-wcolor="#241914" title="Ink Black" style="background:#241914;"></button>
+                <button type="button" class="w-color" data-wcolor="#0f5c5c" title="Peacock Teal" style="background:#0f5c5c;"></button>
+                <button type="button" class="w-color" data-wcolor="#b14328" title="Terracotta" style="background:#b14328;"></button>
+                <button type="button" class="w-color" data-wcolor="#d49b1a" title="Turmeric Gold" style="background:#d49b1a;"></button>
+              </div>
+              <label class="writer-size-label">
+                <span>Stroke</span>
+                <input type="range" id="writer-stroke-size" min="6" max="24" value="14" />
+              </label>
+              <button type="button" class="btn btn-subtle" id="writer-toggle-guide" style="padding:0.45rem 0.9rem; font-size:0.82rem;">Hide Guide</button>
+              <button type="button" class="btn btn-subtle" id="writer-undo" style="padding:0.45rem 0.9rem; font-size:0.82rem;">Undo</button>
+              <button type="button" class="btn btn-subtle" id="writer-clear" style="padding:0.45rem 0.9rem; font-size:0.82rem;">Clear</button>
+              <button type="button" class="btn btn-gold" id="writer-save-png" style="padding:0.45rem 0.9rem; font-size:0.82rem;">Save PNG</button>
+            </div>
+
+            <div class="writer-nav-row">
+              <button type="button" class="btn btn-subtle" id="writer-prev">Previous Letter</button>
+              <button type="button" class="btn btn-teal" id="writer-mark-done">Mark Practiced &amp; Next</button>
+              <button type="button" class="btn btn-maroon" id="writer-next">Next Letter</button>
+            </div>
+          </div>
+
+          <!-- Right / Bottom on mobile: Scrollable All 49 Letters Picker -->
+          <div class="writer-picker-panel">
+            <div class="writer-picker-head">
+              <strong>Choose Any Kannada Letter</strong>
+              <span id="writer-count-label">49 letters</span>
+            </div>
+            <div class="writer-letter-grid" id="writer-letter-grid"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7C. 15-Day Corporate Spoken Kannada LMS (English / Hindi / Kannada) ==================== -->
+  <section class="section section-alt" id="corporate-lms">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">15-Day Corporate Spoken Kannada &middot; English &middot; हिन्दी &middot; ಕನ್ನಡ</div>
+        <h2>Daily 15–20 Min Corporate LMS &amp; Interactive Slides</h2>
+        <p>Built from the South Region Deployment &amp; Client Visit Program for Hindi- and English-speaking teams working across Old Mysuru &amp; Uttara Karnataka—with interactive PPT slide decks, trilingual audio drills, and daily activity submissions for <strong>Sumit</strong> and teammates to <strong>sivamohanbabu@gmail.com</strong>.</p>
+      </div>
+
+      <!-- 4 Shortcuts for Hindi Speakers -->
+      <div class="lms-shortcuts" id="lms-shortcuts"></div>
+
+      <!-- Cohort Bar & Progress -->
+      <div class="lms-cohort-bar">
+        <div class="lms-cohort-left">
+          <label class="lms-label">
+            <span>Teammate:</span>
+            <select id="lms-teammate-select" class="lms-select" aria-label="Select teammate">
+              <option value="Sumit">Sumit</option>
+              <option value="Siva Mohan Babu">Siva Mohan Babu</option>
+              <option value="Custom">Other teammate...</option>
+            </select>
+          </label>
+          <input type="text" id="lms-teammate-custom" class="lms-input" placeholder="Enter teammate name" style="display:none;" />
+        </div>
+        <div class="lms-cohort-right">
+          <span class="writer-progress-pill" id="lms-progress-pill">Completed: 0 / 15 Days</span>
+          <a href="assets/decks/google-forms-15-day-guide.md" download="15-day-telugu-google-forms-guide.md" class="btn btn-subtle" style="padding:0.42rem 0.9rem; font-size:0.8rem;">Forms Setup Guide</a>
+        </div>
+      </div>
+      <div class="writer-progress-bar" style="margin-bottom:1.4rem;"><div class="writer-progress-fill" id="lms-progress-fill"></div></div>
+
+      <!-- 3-Module 15-Day Roadmap -->
+      <div class="lms-roadmap" id="lms-roadmap"></div>
+
+      <!-- Summary of the Videos (Day 1 & Day 2) — Mobile & Hybrid-App Ready -->
+      <div class="lms-summary-videos" id="lms-summary-videos-section">
+        <div class="lms-summary-video-head">
+          <div>
+            <span class="culture-cat">Session Recaps &middot; HD MP4</span>
+            <h3>Summary of the Videos (Day 1 &amp; Day 2)</h3>
+            <p>Quick 10-second summary recaps built for instant inline playback across desktop, mobile browsers, and hybrid apps (iOS WKWebView &amp; Android WebView).</p>
+          </div>
+          <span class="tag-chip">H.264 &middot; AAC &middot; Faststart</span>
+        </div>
+        <div class="lms-video-grid" id="lms-summary-videos-grid"></div>
+      </div>
+
+      <!-- Active Day Workspace -->
+      <div class="lms-workspace" id="lms-workspace">
+        <div class="lms-day-head">
+          <div>
+            <span class="culture-cat" id="lms-day-module-label">Module 1 &middot; Day 1</span>
+            <h3 id="lms-day-title">Greetings &amp; Respect Marker "-andi"</h3>
+            <p id="lms-day-focus" style="margin:0.2rem 0 0; color:var(--muted); font-size:0.9rem;"></p>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+            <span class="tag-chip" id="lms-day-duration">15 min session</span>
+            <button type="button" class="btn btn-gold" id="lms-fullscreen-btn" style="padding:0.42rem 0.9rem; font-size:0.8rem;">Fullscreen PPT</button>
+          </div>
+        </div>
+
+        <!-- 15-20 min Pacing Strip -->
+        <div class="lms-pacing-row" id="lms-pacing-row"></div>
+
+        <!-- Interactive 6-Slide PPT Player -->
+        <div class="lms-ppt-shell" id="lms-ppt-shell">
+          <div class="lms-ppt-stage" id="lms-ppt-stage"></div>
+          <div class="lms-ppt-controls">
+            <button type="button" class="btn btn-subtle" id="lms-slide-prev" style="padding:0.45rem 0.95rem; font-size:0.82rem;">Prev Slide</button>
+            <div class="lms-slide-dots" id="lms-slide-dots"></div>
+            <span id="lms-slide-counter" style="font-size:0.82rem; font-weight:700; color:var(--muted);">Slide 1 / 6</span>
+            <button type="button" class="btn btn-maroon" id="lms-slide-next" style="padding:0.45rem 0.95rem; font-size:0.82rem;">Next Slide</button>
+          </div>
+        </div>
+
+        <!-- Trilingual Phrase Reference Table -->
+        <div class="akshara-subheader" style="margin-top:1.5rem;">
+          <h3>Trilingual Reference (English &middot; हिन्दी &middot; ಕನ್ನಡ)</h3>
+          <span style="font-size:0.84rem; color:var(--muted);">Click any audio button for native Kannada pronunciation</span>
+        </div>
+        <div class="dialect-table-wrap" style="margin-bottom:1.5rem;">
+          <table class="dialect-table">
+            <thead>
+              <tr>
+                <th>English</th>
+                <th>Hindi (हिन्दी)</th>
+                <th>Kannada (ಕನ್ನಡ)</th>
+                <th>Listen</th>
+              </tr>
+            </thead>
+            <tbody id="lms-phrases-tbody"></tbody>
+          </table>
+        </div>
+
+        <!-- Daily Activity Submission, Google Forms & Drive Panel -->
+        <div class="lms-submit-grid">
+          <div class="lms-submit-card">
+            <h4>Daily Session Submission (Sumit &amp; Team)</h4>
+            <p id="lms-activity-desc" style="font-size:0.88rem; color:#463730; margin:0 0 0.75rem;"></p>
+            <textarea id="lms-reflection-input" class="lms-textarea" rows="3" placeholder="Write your Kannada practice sentence, roleplay note, or question for today..."></textarea>
+            <div style="display:flex; gap:0.55rem; flex-wrap:wrap; margin-top:0.75rem;">
+              <button type="button" class="btn btn-teal" id="lms-complete-day-btn">Mark Day Complete</button>
+              <button type="button" class="btn btn-maroon" id="lms-email-submit-btn">Send Daily Report to sivamohanbabu@gmail.com</button>
+            </div>
+          </div>
+
+          <div class="lms-submit-card">
+            <h4>Google Forms, Video &amp; Drive Hub (sivamohanbabu@gmail.com)</h4>
+            <p style="font-size:0.84rem; color:var(--muted); margin:0 0 0.75rem;">
+              Link your daily Google Form, Drive folder, and <strong>session video</strong> (YouTube, Drive video, or Meet recording) so teammates can open or share everything during the live session.
+            </p>
+            <div class="lms-link-row">
+              <input type="url" id="lms-form-url-input" class="lms-input" placeholder="Paste Google Form URL (https://forms.gle/...)" />
+              <input type="url" id="lms-drive-url-input" class="lms-input" placeholder="Paste Google Drive Folder URL (https://drive.google.com/...)" />
+              <input type="text" inputmode="url" id="lms-video-url-input" class="lms-input" placeholder="Paste Day Video Link (MP4 / YouTube / Drive / Meet recording...)" />
+              <button type="button" class="btn btn-subtle" id="lms-save-links-btn" style="padding:0.45rem 0.9rem; font-size:0.8rem;">Save Links</button>
+            </div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.75rem;">
+              <a href="#" id="lms-open-form-btn" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="padding:0.46rem 0.9rem; font-size:0.81rem;">Open Google Form</a>
+              <a href="#" id="lms-open-drive-btn" target="_blank" rel="noopener noreferrer" class="btn btn-subtle" style="padding:0.46rem 0.9rem; font-size:0.81rem;">Open Google Drive</a>
+              <a href="#" id="lms-open-video-btn" target="_blank" rel="noopener noreferrer" class="btn btn-teal" style="padding:0.46rem 0.9rem; font-size:0.81rem;">Open Video</a>
+              <button type="button" id="lms-copy-video-btn" class="btn btn-subtle" style="padding:0.46rem 0.9rem; font-size:0.81rem;">Copy Video Link</button>
+            </div>
+            <div id="lms-video-embed-wrap" class="lms-video-embed" style="display:none;"></div>
+            <div id="lms-links-note" style="font-size:0.78rem; color:var(--muted); margin-top:0.5rem;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. Scan & Share (Live Website QR Code Only) ==================== -->
+  <section class="section section-alt" id="share">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ &middot; Scan &amp; Share</div>
+        <h2>Scan to Open the Live Website</h2>
+        <p>Point any phone camera at the QR code below to open Karnataka Vaibhavam directly on mobile and share it with friends, students, and families worldwide.</p>
+      </div>
+
+      <div class="qr-grid qr-grid-single">
+        <div class="qr-card">
+          <div class="qr-frame">
+            <img src="assets/images/hero-mysore-palace.jpg" alt="QR code for Karnataka Vaibhavam live website" width="220" height="220" />
+          </div>
+          <div class="qr-body">
+            <span class="culture-cat">Live Heritage &amp; Learning Portal</span>
+            <h3>Karnataka Vaibhavam Website</h3>
+            <p class="qr-url">https://sivamohanbabu.github.io/karnataka-vaibhavam/</p>
+            <div class="qr-actions">
+              <a href="https://sivamohanbabu.github.io/karnataka-vaibhavam/" target="_blank" rel="noopener noreferrer" class="btn btn-teal" style="padding:0.55rem 1.05rem; font-size:0.84rem;">Open Website</a>
+              <button type="button" class="btn btn-subtle" data-copy-url="https://sivamohanbabu.github.io/karnataka-vaibhavam/" style="padding:0.55rem 1.05rem; font-size:0.84rem;">Copy Link</button>
+              <a href="assets/images/qr-live-site.png" download="karnataka-vaibhavam-website-qr.png" class="btn btn-gold" style="padding:0.55rem 1.05rem; font-size:0.84rem;">Download QR</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detail Lightbox Modal -->
+  <div class="modal-backdrop" id="detail-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">×</button>
+      <img id="modal-img" class="modal-hero-img" src="" alt="" />
+      <div class="modal-content" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="muggu-divider" aria-hidden="true"></div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Karnataka Vaibhavam • ಕರ್ನಾಟಕ ವೈಭವ</h4>
+          <p style="font-size:0.9rem; max-width:380px; margin:0 0 0.7rem;">
+            Celebrating the royal palaces, Hoysala &amp; Vijayanagara history, all four regions, culinary heritage, sacred rangoli, classical arts, and melodic language of Uttara Karnataka and Old Mysuru.
+          </p>
+          <p class="telugu" style="color:var(--gold-soft); font-size:0.95rem; margin:0;">
+            “ಸಿರಿಗನ್ನಡಂ ಗೆಲ್ಗೆ, ಸಿರಿಗನ್ನಡಂ ಬಾಳ್ಗೆ” — ಬಿ. ಎಂ. ಶ್ರೀಕಂಠಯ್ಯ
+          </p>
+        </div>
+        <div>
+          <h4>Explore Heritage</h4>
+          <ul>
+            <li><a href="#palaces">Palaces &amp; Heritage Places</a></li>
+            <li><a href="#regions">4 Karnataka Regions &amp; Dialects</a></li>
+            <li><a href="#history">History &amp; Dynasties Timeline</a></li>
+            <li><a href="#food">Regional Food &amp; Cuisine</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Events, Rangoli &amp; Language</h4>
+          <ul>
+            <li><a href="#events">Festivals, Dance &amp; Crafts</a></li>
+            <li><a href="#muggus">Traditional Rangoli &amp; Studio</a></li>
+            <li><a href="#learn">Kannada Script, Words &amp; Dialects</a></li>
+            <li><a href="#learn">Quiz &amp; Script Tracing Pad</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Crafted for Kannada heritage across Karnataka &bull; Heritage photography sourced from generated originals &amp; Wikimedia Commons / Wikipedia (CC licenses). Audio via browser Web Speech API (<code>kn-IN</code>).
+      </div>
+    </div>
+  </footer>
+
+  <!-- Data & Application Scripts -->
+  <script src="data/palaces.js"></script>
+  <script src="data/regions.js"></script>
+  <script src="data/history.js"></script>
+  <script src="data/food.js"></script>
+  <script src="data/events.js"></script>
+  <script src="data/rangoli.js"></script>
+  <script src="data/telugu-lessons.js"></script>
+  <script src="data/telugu-guide.js"></script>
+  <script src="data/corporate-lms.js?v=20261222e"></script>
+  <script src="data/audio-map.js"></script>
+  <script src="js/edge-tts-player.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
+  <script src="js/indic-switcher.js?v=1"></script>
+  <script src="js/kannada-assistant.js?v=20261225"></script>
+  <script src="js/kannada-chatbot.js?v=20261225"></script>
+</body>
+</html>
