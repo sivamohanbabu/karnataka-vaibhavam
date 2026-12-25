@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Navilu and Deepa Rangoli">
+  <rect width="400" height="400" fill="#5c0d0d"/>
+  <rect x="14" y="14" width="372" height="372" rx="16" fill="none" stroke="#d99707" stroke-width="3" opacity="0.7"/>
+  <rect x="24" y="24" width="352" height="352" rx="12" fill="none" stroke="#facc15" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+  <circle cx="200" cy="200" r="142" fill="none" stroke="#facc15" stroke-width="3" stroke-dasharray="10 6"/>
+  <circle cx="200" cy="200" r="118" fill="#115e59" opacity="0.45" stroke="#fcf8ef" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(0 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(0 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(45 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(45 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(90 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(90 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(135 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(135 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(180 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(180 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(225 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(225 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(270 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(270 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M200,90 C222,125 222,160 200,175 C178,160 178,125 200,90 Z" transform="rotate(315 200 200)" fill="#d99707" stroke="#fcf8ef" stroke-width="1.8"/>
+  <circle cx="200" cy="122" r="9" transform="rotate(315 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <path d="M150,210 Q200,260 250,210 Z" fill="#d99707" stroke="#facc15" stroke-width="3"/>
+  <path d="M200,145 Q222,185 200,208 Q178,185 200,145 Z" fill="#facc15" stroke="#fcf8ef" stroke-width="2"/>
+</svg>

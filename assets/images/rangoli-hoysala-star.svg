@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Hoysala Star Plan Rangoli">
+  <rect width="400" height="400" fill="#5c0d0d"/>
+  <rect x="14" y="14" width="372" height="372" rx="16" fill="none" stroke="#d99707" stroke-width="3" opacity="0.7"/>
+  <rect x="24" y="24" width="352" height="352" rx="12" fill="none" stroke="#facc15" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+  <circle cx="200" cy="200" r="148" fill="none" stroke="#d99707" stroke-width="2"/>
+  <rect x="108" y="108" width="184" height="184" transform="rotate(0 200 200)" fill="none" stroke="#facc15" stroke-width="2.6"/>
+  <rect x="108" y="108" width="184" height="184" transform="rotate(22 200 200)" fill="none" stroke="#fcf8ef" stroke-width="2.6"/>
+  <rect x="108" y="108" width="184" height="184" transform="rotate(44 200 200)" fill="none" stroke="#facc15" stroke-width="2.6"/>
+  <rect x="108" y="108" width="184" height="184" transform="rotate(66 200 200)" fill="none" stroke="#fcf8ef" stroke-width="2.6"/>
+  <rect x="108" y="108" width="184" height="184" transform="rotate(88 200 200)" fill="none" stroke="#facc15" stroke-width="2.6"/>
+  <circle cx="200" cy="200" r="44" fill="#115e59" stroke="#facc15" stroke-width="3"/>
+  <circle cx="200" cy="200" r="16" fill="#facc15"/>
+</svg>

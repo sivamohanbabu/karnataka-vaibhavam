@@ -1,4 +1,4 @@
-// Major Karnataka Festivals, Cultural Events & Living Traditions
+// Major Karnataka Festivals, Folk Arts & Living Crafts (sourced from karnatakatourism.org)
 const EVENTS_DATA = [
   {
     id: "mysuru-dasara",
@@ -7,18 +7,18 @@ const EVENTS_DATA = [
     when: "September – October (10 Days)",
     region: "Old Mysuru",
     image: "assets/images/hero-mysore-palace.jpg",
-    description: "Karnataka's official 10-day State Festival celebrating the triumph of Goddess Chamundeshwari over Mahishasura—climaxing in the regal Jumboo Savari elephant procession and glowing Mysore Palace.",
-    highlights: ["Jumboo Savari Golden Howdah", "97,000-Bulb Palace Illumination", "Torchlight Parade (Panjina Kavayathu)", "Traditional Doll Display (Gombe Habba)"]
+    description: "Karnataka's 400-year-old 10-day State Festival tracing roots to the Vijayanagara Empire—culminating in the Jumboo Savari golden howdah elephant procession and 97,000-bulb Mysore Palace illumination.",
+    highlights: ["Jumboo Savari Golden Howdah", "97,000-Bulb Palace Illumination", "Panjina Kavayathu Torchlight Parade", "Gombe Habba Doll Display"]
   },
   {
-    id: "ugadi-ka",
-    name: "Ugadi — Kannada New Year",
-    teluguName: "ಯುಗಾದಿ (ಹೊಸ ವರ್ಷ)",
-    when: "March – April (Chaitra Masam)",
-    region: "All Regions",
-    image: "assets/images/karnataka-feast.jpg",
-    description: "Celebrated with mango-leaf toranas, oil baths, Bevu-Bella (neem & jaggery symbolizing life's joy and sorrow), sweet Obbattu/Holige feasts, and auspicious Panchanga reading.",
-    highlights: ["Bevu-Bella Tradition", "Sweet Obbattu / Holige", "Doorway Rangoli", "Poetry & Family Gatherings"]
+    id: "hampi-utsav",
+    name: "Hampi Utsav (Vijaya Utsav)",
+    teluguName: "ಹಂಪಿ ಉತ್ಸವ",
+    when: "November – January (3 Days)",
+    region: "Kalyana Karnataka",
+    image: "assets/images/hampi-chariot.jpg",
+    description: "Grand cultural revival held amid the UNESCO stone ruins of Vijayanagara featuring classical dance, Hindustani-Carnatic concerts, puppet shows, and luminous heritage showcases.",
+    highlights: ["Vittala Temple Backdrop", "Jumboo Savari & Janapada Vahini", "Classical Music Nights", "Light & Sound Heritage Show"]
   },
   {
     id: "kambala",
@@ -27,8 +27,18 @@ const EVENTS_DATA = [
     when: "November – March",
     region: "Karavali",
     image: "assets/images/yakshagana.jpg",
-    description: "Electrifying coastal harvest tradition of Tulunadu where sleek pairs of decorated buffaloes sprint down parallel slushy paddy tracks celebrating gratitude to nature and farmers.",
-    highlights: ["Coastal Tulunadu Tradition", "Slushy Paddy Track Sprints", "Drums & Festive Crowds", "Agricultural Gratitude"]
+    description: "Electrifying coastal harvest tradition of Dakshina Kannada and Udupi where decorated pairs of buffaloes race down parallel slushy paddy tracks celebrating agrarian gratitude.",
+    highlights: ["Tulunadu Heritage", "Slushy Paddy Track Sprints", "Drums & Festive Crowds", "Agrarian Gratitude"]
+  },
+  {
+    id: "rajyotsava",
+    name: "Karnataka Rajyotsava",
+    teluguName: "ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ",
+    when: "November 1",
+    region: "All Regions",
+    image: "assets/images/vidhana-soudha.jpg",
+    description: "State Formation Day commemorating the unification of Kannada-speaking regions in 1956, celebrated across the state with red-and-yellow flags, cultural parades, and Rajyotsava literary honors.",
+    highlights: ["November 1 State Holiday", "Red & Yellow Kannada Flags", "Rajyotsava Awards", "Literary & Music Parades"]
   },
   {
     id: "karaga",
@@ -36,9 +46,19 @@ const EVENTS_DATA = [
     teluguName: "ಬೆಂಗಳೂರು ಕರಗ ಉತ್ಸವ",
     when: "March – April (Chaitra Purnima)",
     region: "Old Mysuru (Bengaluru)",
-    image: "assets/images/hero-mysore-palace.jpg",
-    description: "Bengaluru's centuries-old nocturnal spiritual procession from Dharmaraya Swamy Temple honoring Goddess Draupadi—celebrating unity, courage, and living urban heritage.",
-    highlights: ["Midnight Floral Karaga", "Historic Pete Procession", "Centuries-Old Guild Tradition", "Interfaith Harmony"]
+    image: "assets/images/bangalore-palace.jpg",
+    description: "Bengaluru's centuries-old nocturnal procession from Dharmaraya Swamy Temple honoring Goddess Draupadi—celebrating devotion, community courage, and interfaith harmony.",
+    highlights: ["Midnight Floral Karaga", "Historic Pete Procession", "Centuries-Old Tradition", "Interfaith Harmony"]
+  },
+  {
+    id: "ugadi-ka",
+    name: "Ugadi — Kannada New Year (Bevu-Bella)",
+    teluguName: "ಯುಗಾದಿ (ಬೇವು-ಬೆಲ್ಲ)",
+    when: "March – April (Chaitra Masam)",
+    region: "All Regions",
+    image: "assets/images/karnataka-feast.jpg",
+    description: "New Year welcoming spring with mango-leaf toranas, Bevu-Bella (neem & jaggery symbolizing life's bitter-sweet balance), Obbattu/Holige feasts, and Panchanga reading.",
+    highlights: ["Bevu-Bella Sharing", "Sweet Obbattu / Holige", "Doorway Rangoli", "Panchanga Shravana"]
   },
   {
     id: "sankranti-ka",
@@ -47,8 +67,8 @@ const EVENTS_DATA = [
     when: "January 14 – 15",
     region: "All Regions",
     image: "assets/images/hampi-chariot.jpg",
-    description: "Harvest festival filled with 'Ellu Bella'—a joyful exchange of sesame, jaggery, roasted peanuts, and coconut accompanied by 'ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತನಾಡಿ' (Eat sesame-jaggery and speak kind words!).",
-    highlights: ["Ellu Bella Exchange", "Kicchu Haisodu Cattle Bonfires", "Sugarcane & Sweet Pongal", "Colorful Doorway Rangoli"]
+    description: "Harvest festival celebrated by exchanging Ellu Bella (sesame, jaggery, peanuts, coconut) with the timeless Kannada blessing: 'ಎಳ್ಳು ಬೆಲ್ಲ ತಿಂದು ಒಳ್ಳೆಯ ಮಾತನಾಡಿ'.",
+    highlights: ["Ellu Bella Exchange", "Kicchu Haisodu Cattle Bonfires", "Sugarcane Harvest", "Doorway Rangoli"]
   }
 ];
 
@@ -59,43 +79,52 @@ const CULTURAL_HIGHLIGHTS = [
     title: "Yakshagana Theater",
     teluguTitle: "ಯಕ್ಷಗಾನ",
     image: "assets/images/yakshagana.jpg",
-    description: "High-energy coastal Karnataka dance-drama fusing vibrant crimson-gold costumes, towering ornate headgear, thunderous Chande drums, and spontaneous epic storytelling through the night.",
-    tags: ["Karavali & Malnad", "Live Epic Theater", "Chande Drums"]
+    description: "Night-long coastal Karnataka theater fusing towering kirita headgear, crimson-gold costumes, thunderous Chande & Maddale drums, and improvised Ramayana/Mahabharata storytelling.",
+    tags: ["Karavali & Malnad", "Bhagavatha Storytelling", "Chande Drums"]
   },
   {
-    id: "silk-ilkal",
+    id: "dollu-kunitha",
+    category: "Folk Drum Dance",
+    title: "Dollu Kunitha",
+    teluguTitle: "ಡೊಳ್ಳು ಕುಣಿತ",
+    image: "assets/images/dollu-kunitha.jpg",
+    description: "High-energy rhythmic drum dance of the Kuruba community featuring large decorated drums (dollu), lightning-fast synchronized formations, and devotional chants.",
+    tags: ["Folk Energy", "Synchronized Drums", "State Festivals"]
+  },
+  {
+    id: "kamsale",
+    category: "Devotional Folk Art",
+    title: "Kamsale Nrutya",
+    teluguTitle: "ಕಂಸಾಳೆ ನೃತ್ಯ",
+    image: "assets/images/dollu-kunitha.jpg",
+    description: "Hypnotic bronze-cymbal folk dance honoring Lord Male Mahadeshwara in Old Mysuru and Chamarajanagar, famed for swift rhythmic precision and choral singing.",
+    tags: ["Old Mysuru", "Bronze Cymbals", "Devotional"]
+  },
+  {
+    id: "mysore-silk",
     category: "Handloom Heritage",
-    title: "Mysore Silk & Ilkal Sarees",
-    teluguTitle: "ಮೈಸೂರು ರೇಷ್ಮೆ & ಇಳಕಲ್ ಸೀರೆ",
-    image: "assets/images/hero-mysore-palace.jpg",
-    description: "GI-tagged pure mulberry Mysore Silk enriched with real gold zari borders, alongside North Karnataka's famed Ilkal cotton-silk weaves finished with iconic 'tope teni' red pallus.",
-    tags: ["GI Tagged Silk", "Gold Zari", "Ilkal Kasuti"]
+    title: "Mysore Silk, Ilkal & Kasuti",
+    teluguTitle: "ಮೈಸೂರು ರೇಷ್ಮೆ, ಇಳಕಲ್ & ಕಸೂತಿ",
+    image: "assets/images/mysore-pak.jpg",
+    description: "GI-tagged pure mulberry Mysore Silk woven with real gold zari, North Karnataka's Ilkal sarees, and intricate Dharwad-Hubballi Kasuti embroidery.",
+    tags: ["GI Tagged Silk", "Real Gold Zari", "Kasuti Stitch"]
   },
   {
     id: "channapatna",
     category: "Wooden Toy Craft",
-    title: "Channapatna Lacquer Toys",
-    teluguTitle: "ಚನ್ನಪಟ್ಟಣ ಗೊಂಬೆಗಳು",
-    image: "assets/images/karnataka-feast.jpg",
-    description: "Beloved eco-friendly wooden toys crafted in 'Gombegala Ooru' (Town of Toys) using smooth Aale mara softwood and vibrant natural vegetable dyes sealed with safe lacquer.",
-    tags: ["GI Tagged Craft", "Eco-Friendly", "Vegetable Dyes"]
-  },
-  {
-    id: "bidriware",
-    category: "Metal Craft",
-    title: "Bidriware Silver Inlay",
-    teluguTitle: "ಬಿದ್ರಿಕಲೆ",
+    title: "Channapatna Toys & Bidriware",
+    teluguTitle: "ಚನ್ನಪಟ್ಟಣ ಗೊಂಬೆಗಳು & ಬಿದ್ರಿಕಲೆ",
     image: "assets/images/gol-gumbaz.jpg",
-    description: "Centuries-old Bidar metalwork art inlaying gleaming pure silver geometric and floral motifs onto blackened zinc-copper alloy surfaces crafted using Bidar fort's unique soil.",
-    tags: ["GI Tagged", "Bidar Heritage", "Silver Inlay"]
+    description: "Safe vegetable-dyed wooden lacquer toys from 'Toy Town' Channapatna alongside Bidar's centuries-old silver-inlaid blackened Bidriware metalwork.",
+    tags: ["GI Tagged Crafts", "Eco-Friendly Wood", "Silver Inlay"]
   },
   {
-    id: "dasa-music",
-    category: "Classical Music",
-    title: "Dasa Sahitya & Carnatic Roots",
-    teluguTitle: "ದಾಸ ಸಾಹಿತ್ಯ & ಕರ್ನಾಟಕ ಸಂಗೀತ",
+    id: "dasa-sahitya",
+    category: "Music & Literature",
+    title: "Vachana & Dasa Sahitya",
+    teluguTitle: "ವಚನ & ದಾಸ ಸಾಹಿತ್ಯ",
     image: "assets/images/belur-temple.jpg",
-    description: "Karnataka gave Carnatic music its father, Sri Purandaradasa, whose soulful Kannada kritis and foundational Sarali Varisas continue to train classical musicians across the globe.",
-    tags: ["Purandaradasa", "Kanakadasa", "Carnatic Foundation"]
+    description: "Basavanna & Akka Mahadevi's egalitarian 12th-century Vachanas and Purandaradasa & Kanakadasa's timeless Carnatic Devaranaamas that shaped Karnataka's spiritual soul.",
+    tags: ["Basavanna", "Purandaradasa", "Kanakadasa"]
   }
 ];

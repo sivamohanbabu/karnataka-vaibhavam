@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Karnataka Kamala Lotus Rangoli">
+  <rect width="400" height="400" fill="#5c0d0d"/>
+  <rect x="14" y="14" width="372" height="372" rx="16" fill="none" stroke="#d99707" stroke-width="3" opacity="0.7"/>
+  <rect x="24" y="24" width="352" height="352" rx="12" fill="none" stroke="#facc15" stroke-width="1" stroke-dasharray="6 4" opacity="0.5"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(0 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(30 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(60 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(90 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(120 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(150 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(180 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(210 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(240 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(270 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(300 200 200)" fill="#facc15" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="112" rx="28" ry="62" transform="rotate(330 200 200)" fill="#9e1b1b" stroke="#fcf8ef" stroke-width="2" opacity="0.92"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(0 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(45 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(90 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(135 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(180 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(225 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(270 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <ellipse cx="200" cy="150" rx="18" ry="38" transform="rotate(315 200 200)" fill="#115e59" stroke="#facc15" stroke-width="2"/>
+  <circle cx="200" cy="200" r="32" fill="#facc15" stroke="#fcf8ef" stroke-width="3"/>
+</svg>

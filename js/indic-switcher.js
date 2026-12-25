@@ -9,10 +9,10 @@
   "use strict";
 
   const LANGUAGES = [
-    { code: "te", name: "Telugu", native: "తెలుగు", font: null, dir: "ltr", type: "original" },
+    { code: "kn", name: "Kannada", native: "ಕನ್ನಡ", font: null, dir: "ltr", type: "original" },
     { code: "hi", name: "Hindi", native: "हिन्दी", font: "Noto+Sans+Devanagari:wght@400;600;700", family: "'Noto Sans Devanagari'", base: 0x0900, dir: "ltr", type: "brahmic" },
     { code: "ta", name: "Tamil", native: "தமிழ்", font: "Noto+Sans+Tamil:wght@400;600;700", family: "'Noto Sans Tamil'", base: 0x0b80, dir: "ltr", type: "tamil" },
-    { code: "kn", name: "Kannada", native: "ಕನ್ನಡ", font: "Noto+Sans+Kannada:wght@400;600;700", family: "'Noto Sans Kannada'", base: 0x0c80, dir: "ltr", type: "brahmic" },
+    { code: "te", name: "Telugu", native: "తెలుగు", font: "Noto+Sans+Telugu:wght@400;600;700", family: "'Noto Sans Telugu'", base: 0x0c00, dir: "ltr", type: "brahmic" },
     { code: "ml", name: "Malayalam", native: "മലയാളം", font: "Noto+Sans+Malayalam:wght@400;600;700", family: "'Noto Sans Malayalam'", base: 0x0d00, dir: "ltr", type: "brahmic" },
     { code: "mr", name: "Marathi", native: "मराठी", font: "Noto+Sans+Devanagari:wght@400;600;700", family: "'Noto Sans Devanagari'", base: 0x0900, dir: "ltr", type: "brahmic" },
     { code: "bn", name: "Bengali", native: "বাংলা", font: "Noto+Sans+Bengali:wght@400;600;700", family: "'Noto Sans Bengali'", base: 0x0980, dir: "ltr", type: "bengali" },
@@ -28,14 +28,14 @@
   // Core UI Translations (Hero, Nav, Section Headings)
   const UI_STRINGS = {
     te: {
-      heroTitle: "Royal Palaces, Regions, History, Food & Telugu",
+      heroTitle: "Royal Palaces, Regions, History, Food & Kannada",
       storyTitle: "The Story of Telugu in Few Words",
       palacesTitle: "Palaces & Iconic Heritage Places",
-      regionsTitle: "Regions of Telugu Heritage",
+      regionsTitle: "Regions of Karnataka Heritage",
       historyTitle: "History, Empires & Classical Legacy",
       foodTitle: "Food & Culinary Heritage Across All Regions",
       eventsTitle: "Festivals, Events & Cultural Arts",
-      muggusTitle: "All Traditional Muggus & Studio",
+      muggusTitle: "Traditional Rangoli & Hase Chitra Studio",
       learnTitle: "Interactive Telugu Learning Portal",
       writeTitle: "Write All 49 Telugu Letters With Your Finger",
       lmsTitle: "Daily 15–20 Min Corporate LMS & Interactive Slides",
@@ -210,14 +210,14 @@
       shareTitle: "ویب سائٹ کھولنے کے لیے اسکین کریں"
     },
     en: {
-      heroTitle: "Royal Palaces, Regions, History, Food & Telugu",
+      heroTitle: "Royal Palaces, Regions, History, Food & Kannada",
       storyTitle: "The Story of Telugu in Few Words",
       palacesTitle: "Palaces & Iconic Heritage Places",
-      regionsTitle: "Regions of Telugu Heritage",
+      regionsTitle: "Regions of Karnataka Heritage",
       historyTitle: "History, Empires & Classical Legacy",
       foodTitle: "Food & Culinary Heritage Across All Regions",
       eventsTitle: "Festivals, Events & Cultural Arts",
-      muggusTitle: "All Traditional Muggus & Studio",
+      muggusTitle: "Traditional Rangoli & Hase Chitra Studio",
       learnTitle: "Interactive Telugu Learning Portal",
       writeTitle: "Write All 49 Telugu Letters With Your Finger",
       lmsTitle: "Daily 15–20 Min Corporate LMS & Interactive Slides",
@@ -265,10 +265,10 @@
     let out = "";
     for (let i = 0; i < str.length; i++) {
       const code = str.charCodeAt(i);
-      const off = code - 0x0c00;
+      const off = code - 0x0c80;
       if (off < 0 || off > 0x7f) { out += str[i]; continue; }
       if (TE_CONSONANTS[off]) {
-        const nextOff = i + 1 < str.length ? str.charCodeAt(i + 1) - 0x0c00 : -1;
+        const nextOff = i + 1 < str.length ? str.charCodeAt(i + 1) - 0x0c80 : -1;
         out += TE_CONSONANTS[off];
         if (nextOff === 0x4d) { i++; }
         else if (TE_MATRAS[nextOff]) { out += TE_MATRAS[nextOff]; i++; }
@@ -289,10 +289,10 @@
     let out = "";
     for (let i = 0; i < str.length; i++) {
       const code = str.charCodeAt(i);
-      const off = code - 0x0c00;
+      const off = code - 0x0c80;
       if (off < 0 || off > 0x7f) { out += str[i]; continue; }
       if (TE_UR_CONS[off]) {
-        const nextOff = i + 1 < str.length ? str.charCodeAt(i + 1) - 0x0c00 : -1;
+        const nextOff = i + 1 < str.length ? str.charCodeAt(i + 1) - 0x0c80 : -1;
         out += TE_UR_CONS[off];
         if (nextOff === 0x4d) { i++; }
         else if (TE_UR_MATRA[nextOff]) { out += TE_UR_MATRA[nextOff]; i++; }
@@ -312,7 +312,7 @@
     let out = "";
     for (let i = 0; i < str.length; i++) {
       const code = str.charCodeAt(i);
-      const off = code - 0x0c00;
+      const off = code - 0x0c80;
       if (off < 0 || off > 0x7f) { out += str[i]; continue; }
 
       let targetOff = off;
