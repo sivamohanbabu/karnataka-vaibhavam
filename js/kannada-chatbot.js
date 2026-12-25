@@ -160,8 +160,8 @@
     const prefs = window.EdgeTTSPlayer.getPrefs();
     document.getElementById("tv-quick-voice").value = prefs.voice;
     document.getElementById("tv-autospeak-toggle").checked = Boolean(prefs.autoSpeak);
-    document.getElementById("tv-chat-launcher").onclick = () => { isOpen = !isOpen; document.getElementById("tv-chat-panel").classList.toggle("open", isOpen); if (isOpen) render(); };
-    document.getElementById("tv-close-btn").onclick = () => { isOpen = false; document.getElementById("tv-chat-panel").classList.remove("open"); };
+    document.getElementById("tv-chat-launcher").onclick = () => { isOpen = !isOpen; document.getElementById("tv-chat-panel").classList.toggle("open", isOpen); document.body.classList.toggle("tv-chat-mobile-open", isOpen && window.innerWidth <= 640); if (isOpen) render(); };
+    document.getElementById("tv-close-btn").onclick = () => { isOpen = false; document.getElementById("tv-chat-panel").classList.remove("open"); document.body.classList.remove("tv-chat-mobile-open"); };
     document.getElementById("tv-expand-btn").onclick = () => document.getElementById("tv-chat-panel").classList.toggle("expanded");
     document.getElementById("tv-clear-btn").onclick = () => { window.KannadaAssistant.clearHistory(); render(); };
     document.getElementById("tv-ui-lang").onchange = (e) => { window.KannadaAssistant.updateMemory({ uiLang: e.target.value }); render(); };
